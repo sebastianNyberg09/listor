@@ -1,0 +1,50 @@
+body{
+background-color:lightgray;
+}
+ul {
+list-style-type: square;
+
+}
+
+ol{
+list-style-type: upper-roman;
+}
+
+ul ul{
+list-style-type: circle;
+
+}
+
+#exempel{
+text-align: center;
+}
+
+#lista1{
+    border:6px solid rgb(7, 132, 167);
+    border-radius: 20px;
+    margin:5px;
+    padding-left:35px;
+width:50%;
+background-image: url(frukt\ skål.jpg);
+}
+
+#lista2{
+border:6px solid magenta;
+border-radius: 10px;
+padding-left:50%;
+background-image: url(buss.jpg);
+background-position: center;
+color:lightgreen;
+}
+
+#lista3{
+border:6px solid chocolate;
+border-radius: 7px;
+padding-left:180px;
+margin:8px;
+background-image: url(katt.jpg);
+background-position:center;
+background-size: 50%;
+color:blue;
+}
+
